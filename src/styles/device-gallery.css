@@ -28,6 +28,8 @@
 .site-header-wrap { position: sticky; top: 0; z-index: 20; background: var(--paper); }
 .social-links a { display: inline-flex; align-items: center; gap: .4rem; }
 .social-links svg { width: 1rem; height: 1rem; flex: none; }
+.site-footer { position: relative; margin-top: 7rem; }
+.footer-nami { position: absolute; width: 150px; height: auto; left: 50%; top: -97px; transform: translateX(-50%); pointer-events: none; }
 .project-chapter { scroll-margin-top: 76px; }
 :root[data-theme='dark'] #omnihealth { background: #3a3029; color: #f3ecdf; }
 :root[data-theme='dark'] #omnihealth .eyebrow,
@@ -38,6 +40,8 @@
 .standard-note a:hover { color: var(--cream); }
 #webond, #livestock { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(2rem, 4vw, 4rem); padding-inline: max(1.5rem, calc((100vw - 1400px) / 2)); }
 @media (max-width: 720px) {
+  .site-footer { padding-top: 2.5rem; }
+  .footer-nami { width: 130px; top: -84px; }
   .project-chapter { scroll-margin-top: 68px; }
   #webond, #livestock { grid-template-columns: minmax(0, 1fr); padding-inline: 1.25rem; }
   .chapter-copy h2 { font-size: clamp(3rem, 12vw, 5rem); overflow-wrap: anywhere; }
