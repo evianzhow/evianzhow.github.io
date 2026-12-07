@@ -26,6 +26,8 @@
 .contact-form-embed { display: block; width: 100%; min-height: 900px; border: 0; border-radius: .75rem; background: #fff; }
 :root[data-theme='dark'] .contact-form-embed { filter: invert(1) hue-rotate(180deg); }
 .site-header-wrap { position: sticky; top: 0; z-index: 20; background: var(--paper); }
+.social-links a { display: inline-flex; align-items: center; gap: .4rem; }
+.social-links svg { width: 1rem; height: 1rem; flex: none; }
 .project-chapter { scroll-margin-top: 76px; }
 :root[data-theme='dark'] #omnihealth { background: #3a3029; color: #f3ecdf; }
 :root[data-theme='dark'] #omnihealth .eyebrow,
