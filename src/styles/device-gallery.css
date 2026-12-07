@@ -1,0 +1,40 @@
+.device-gallery { min-width: 0; }
+.device-gallery__display { display: grid; grid-template-columns: 2.5rem minmax(0, 310px) 2.5rem; justify-content: center; align-items: center; gap: clamp(.25rem, 1vw, 1rem); }
+.device-gallery--tablet .device-gallery__display { grid-template-columns: 2rem minmax(0, 780px) 2rem; gap: .25rem; }
+.device-gallery__display button { border: 0; background: transparent; color: #f8f1e6; font-size: 2.5rem; line-height: 1; cursor: pointer; padding: .5rem; }
+.device-gallery__display button:disabled { opacity: .2; cursor: default; }
+.device-gallery--light .device-gallery__display button { color: var(--ink); }
+.device-gallery__display button:focus-visible, .device-screen:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.device-frame { position: relative; width: 100%; aspect-ratio: 990 / 1934; background: url('/images/ditto/iphone-6s-space-gray.png') center / 100% 100% no-repeat; }
+.device-screen { position: absolute; left: 12.121212%; top: 15.511893%; width: 75.757576%; height: 68.976215%; overflow: hidden; touch-action: pan-y; background: #000; }
+.device-gallery--tablet .device-frame { aspect-ratio: 2620 / 1868; background-image: url('/images/webond/ipad-pro-11-space-black.png'); }
+.device-gallery--tablet .device-frame::after { content: ''; position: absolute; inset: 0; background: url('/images/webond/ipad-pro-11-space-black.png') center / 100% 100% no-repeat; pointer-events: none; }
+.device-gallery--tablet .device-screen { left: 3.816794%; top: 5.353319%; width: 92.366412%; height: 89.293362%; }
+.device-gallery__slides { display: flex; width: 100%; height: 100%; transition: transform .3s ease; }
+.device-gallery__slide { flex: 0 0 100%; width: 100%; height: 100%; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.device-gallery__slide::-webkit-scrollbar { display: none; }
+.device-gallery__slide img { display: block; width: 100%; height: auto; }
+.device-gallery--fit .device-gallery__slide { overflow: hidden; background: #002f42; }
+.device-gallery--fit .device-gallery__slide img { width: 100%; height: 100%; object-fit: contain; }
+.device-gallery__slide img.device-gallery__image--padded { width: 200%; max-width: none; position: relative; left: -50%; }
+.device-gallery--crop-first .device-gallery__slide:first-child img { width: 102.1157%; max-width: none; position: relative; left: -1.0578%; }
+.device-gallery__status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.device-gallery__caption { text-align: center; font-size: .8rem; color: #c7bcad; }
+.device-gallery--light .device-gallery__caption { color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .device-gallery__slides { transition: none; } }
+.chapter-soft { background: var(--paper-deep); color: var(--ink); }
+.site-header-wrap { position: sticky; top: 0; z-index: 20; background: var(--paper); }
+.project-chapter { scroll-margin-top: 76px; }
+:root[data-theme='dark'] #omnihealth { background: #3a3029; color: #f3ecdf; }
+:root[data-theme='dark'] #omnihealth .eyebrow,
+:root[data-theme='dark'] #omnihealth .device-gallery__caption { color: #c9b9a8; }
+.chapter-night .eyebrow { color: #c7bcad; }
+.chapter-copy .standard-note { margin-top: 1.5rem; font-size: .75rem; color: #c7bcad; }
+.standard-note a { text-decoration: underline; text-underline-offset: .2em; }
+.standard-note a:hover { color: var(--cream); }
+#webond, #livestock { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(2rem, 4vw, 4rem); padding-inline: max(1.5rem, calc((100vw - 1400px) / 2)); }
+@media (max-width: 720px) {
+  .project-chapter { scroll-margin-top: 68px; }
+  #webond, #livestock { grid-template-columns: minmax(0, 1fr); padding-inline: 1.25rem; }
+  .chapter-copy h2 { font-size: clamp(3rem, 12vw, 5rem); overflow-wrap: anywhere; }
+}

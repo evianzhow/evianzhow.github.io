@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DeviceGallery from '../components/DeviceGallery.astro';
+---
+
+<BaseLayout title="Portfolio — Evian Zhou" description="Selected product and digital experience work by Evian Zhou.">
+  <section class="portfolio-intro shell">
+    <p class="eyebrow">SELECTED WORK</p>
+    <h1>Work shaped around real lives and everyday needs.</h1>
+    <p>From agricultural finance to healthcare and student communities, these projects explore how technology can help people make connections and decisions.</p>
+  </section>
+  <section id="livestock" class="project-chapter chapter-night">
+    <div class="chapter-copy"><p class="eyebrow">PRODUCT MANAGEMENT · AGRICULTURAL FINANCE</p><h2>Livestock Assets Monitoring</h2><p>A web-based SaaS service for agricultural finance clients, supporting loans backed by livestock assets. Connected ear tags bring together location, movement and vital-sign data, while edge devices connect live video and AI-assisted inventory counting.</p><p>I helped shape the product and worked with banks toward common IoT device protocols and interfaces.</p><p class="standard-note">Read the standard: <a href="https://1drv.ms/f/c/169f94a4c5440788/IgCIB0TFpJSfIIAWxSgAAAAAAVjSs0MREXCi12-G1tUZsRA?e=YCzraX" target="_blank" rel="noopener noreferrer">Technical scheme for mortgage and pledge management integrating 5G and IoT—animal industry</a>.</p><div class="tag-row"><span>Product management</span><span>IoT</span><span>Financial services</span></div></div>
+    <DeviceGallery label="Livestock dashboard" device="tablet" mode="fit" caption="AI-reconstructed and anonymized illustrations. Values are illustrative." slides={[{src:"/images/livestock/overview-map.webp",alt:"Illustrative livestock monitoring overview with map"},{src:"/images/livestock/farm.webp",alt:"Illustrative digital farm dashboard"},{src:"/images/livestock/inventory.webp",alt:"Illustrative livestock inventory dashboard"},{src:"/images/livestock/biometrics.webp",alt:"Illustrative livestock biometrics dashboard"}]} /></section>
+  <section id="omnihealth" class="project-chapter chapter-warm">
+    <div class="chapter-copy"><p class="eyebrow">MOBILE ENGINEERING · HEALTHCARE</p><h2>OmniHealth</h2><p>A companion app for health kiosks, bringing medical services, pharmacy orders and telemedicine consultations together. The experience connects with kiosk equipment for blood pressure, heart rate and blood glucose measurements.</p><p>The broader vision was to encourage healthier lives and support data-informed decisions for health benefit providers.</p><div class="tag-row"><span>Mobile app</span><span>Healthcare</span><span>Connected devices</span></div></div>
+    <DeviceGallery label="OmniHealth screenshot" device="phone" mode="scroll" theme="light" caption="Scroll within the screen. AI-translated historical illustrations; controls are not functional." slides={[{src:"/images/omnihealth/home.webp",alt:"OmniHealth home screen",padded:true},{src:"/images/omnihealth/first-aid.webp",alt:"OmniHealth first aid guide"},{src:"/images/omnihealth/records.webp",alt:"OmniHealth measurement records",padded:true}]} /></section>
+  <section id="webond" class="project-chapter chapter-soft">
+    <div class="chapter-copy"><p class="eyebrow">COMMUNITY · STUDY ABROAD</p><h2>Webond</h2><p>A peer-to-peer marketplace connecting prospective international students with people already studying abroad. Students can offer services, discuss their needs directly and begin building connections before their journey.</p><div class="tag-row"><span>Community</span><span>Marketplace</span><span>Education</span></div></div>
+    <DeviceGallery label="WeBond screenshot" device="tablet" mode="scroll" theme="light" cropFirst={true} caption="Scroll within the screen. AI-translated historical illustrations." slides={[{src:"/images/webond/home-english.webp",alt:"WeBond home page"},{src:"/images/webond/college-plan-english.webp",alt:"WeBond college plan preview"}]} /></section>
+  <section id="ditto" class="project-chapter chapter-night">
+    <div class="chapter-copy"><p class="eyebrow">MOBILE ENGINEERING · MEDIA</p><h2>Ditto</h2><p>A short-form video platform built around editorially curated content. The iOS version was built in Swift, embracing the language’s safety features.</p><div class="tag-row"><span>iOS</span><span>Swift</span><span>Editorial content</span></div></div>
+    <DeviceGallery label="Ditto screenshot" device="phone" mode="scroll" caption="Historical screens, enhanced and translated with AI." slides={[{src:"/images/ditto/english-4.webp",alt:"Ditto welcome screen"},{src:"/images/ditto/english-1.webp",alt:"Ditto curated video feed"},{src:"/images/ditto/english-2.webp",alt:"Ditto video collection"},{src:"/images/ditto/english-3.webp",alt:"Ditto video detail screen"}]} /></section>
+  <section class="portfolio-close shell"><p class="eyebrow">LET’S CONNECT</p><h2>Have a project in mind?</h2><a class="button" href="/contact">Get in touch</a></section>
+</BaseLayout>

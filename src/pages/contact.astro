@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Contact — Evian Zhou">
+  <section class="contact-page shell">
+    <p class="eyebrow">CONTACT</p><h1>Let’s make room for a good conversation.</h1>
+    <p class="contact-intro">Questions, project ideas, or a request for my CV are all welcome. Send a short note and I’ll get back to you.</p>
+    <!-- Replace the action URL with a Formspree endpoint, or swap this form for a Google Form iframe when ready. -->
+    <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+      <label>Name<input required name="name" autocomplete="name" /></label>
+      <label>Email<input required type="email" name="email" autocomplete="email" /></label>
+      <label>Message<textarea required name="message" rows="6" placeholder="What’s on your mind?"></textarea></label>
+      <button class="button" type="submit">Send message</button>
+    </form>
+    <p class="form-note">Form delivery is a placeholder. Add your Google Form URL or preferred form service before launch.</p>
+  </section>
+</BaseLayout>

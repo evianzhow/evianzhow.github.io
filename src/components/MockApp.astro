@@ -1,0 +1,36 @@
+---
+interface Props { variant?: 'notes' | 'analytics'; }
+const { variant = 'notes' } = Astro.props;
+---
+
+<div class:list={['mock-app', `mock-app--${variant}`]} data-mock-app>
+  <div class="mock-bar"><b>{variant === 'notes' ? 'Field Notes' : 'A week in balance'}</b><span>Thoughtful tools for everyday life</span></div>
+  {variant === 'notes' ? (
+    <div class="notes-ui">
+      <aside><button class="active">All notes</button><button>Ideas</button><button>Archive</button></aside>
+      <section>
+        <p class="eyebrow">A SMALL PAUSE</p>
+        <h3>A quieter way to collect thoughts.</h3>
+        <p>Tap a category to change the focus of this tiny interface.</p>
+        <div class="note-actions"><button>Keep this thought</button><button class="ghost">Give it a place</button></div>
+      </section>
+    </div>
+  ) : (
+    <div class="analytics-ui">
+      <p class="eyebrow">A GENTLE CHECK-IN</p><strong>12.8<span> hours</span></strong>
+      <div class="bars" aria-label="Weekly activity chart">
+        <i style="--h:34%"></i><i style="--h:68%"></i><i style="--h:48%"></i><i style="--h:88%"></i><i style="--h:60%"></i><i style="--h:76%"></i><i style="--h:42%"></i>
+      </div>
+      <button class="mock-control">Read this week’s reflection</button>
+    </div>
+  )}
+</div>
+
+<script>
+  document.querySelectorAll('[data-mock-app]').forEach((app) => {
+    app.querySelectorAll('button').forEach((button) => button.addEventListener('click', () => {
+      app.querySelectorAll('button').forEach((item) => item.classList.remove('active'));
+      button.classList.add('active');
+    }));
+  });
+</script>

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+tmp/
+
+# Keep source and unused image exports locally; deploy optimized display assets.
+public/images/ditto/english-*.png
+public/images/ditto/screen-*.jpg
+public/images/ditto/iphone-6-frame.jpg
+public/images/omnihealth/home.png
+public/images/omnihealth/first-aid.png
+public/images/omnihealth/records.png
+public/images/omnihealth/iphone-13-starlight.png
+public/images/webond/home-english.png
+public/images/webond/college-plan-english.png
+public/images/livestock/*.png
