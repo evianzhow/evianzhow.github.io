@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { posts } from '../../archive/posts';
+import '../../archive/archive.css';
+export function getStaticPaths() { return [{params:{slug:undefined}}, ...posts.map(post => ({params:{slug:post.slug}}))]; }
+const selected = posts.find(post => post.slug === Astro.params.slug);
+const active = selected || posts[0];
+---
+<BaseLayout title={selected ? `${selected.title} | Archive` : 'Archive | Yifei (Evian) Zhou'} description="An archive of earlier writing on technology and development.">
+<section class:list={['archive', {'archive--reading': selected}]}>
+<header class="archive-heading"><p class="eyebrow">NOTES FROM THE PAST</p><h1>Archive<span> / </span></h1><p>A collection of earlier writing, preserved for the curious.</p></header>
+<div class="archive-split"><aside class="archive-nav" aria-label="Archive posts"><div class="archive-nav-head"><span>THE INDEX</span><span>{posts.length} POSTS</span></div>
+{posts.map((post,i) => <Fragment>{(i === 0 || post.year !== posts[i-1].year) && <h2>{post.year}</h2>}<a href={`/archive/${post.slug}/`} aria-current={active.slug === post.slug ? 'page' : undefined}><span>{post.title}</span><span class="archive-tags">{post.tags.map(tag => <span class="archive-tag">{tag}</span>)}</span></a></Fragment>)}</aside>
+<article class="archive-reader"><a class="archive-back" href="/archive/">← All posts</a><div class="archive-notice">A note from the archive <span>✳</span><p>This content may be outdated. Please double-check details with AI and other reliable sources.</p></div><div class="archive-article"><p class="eyebrow">FROM THE ARCHIVE / {active.year}</p><h2>{active.title}</h2><div class="archive-meta"><time class="archive-date" datetime={active.date}>{active.date}</time><div class="archive-tags">{active.tags.map(tag => <span class="archive-tag">{tag}</span>)}</div></div><div class="archive-prose" set:html={active.html} /></div></article></div></section>
+</BaseLayout>
