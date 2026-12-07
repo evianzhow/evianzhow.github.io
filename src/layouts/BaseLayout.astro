@@ -19,6 +19,11 @@ const { title, description = 'Yifei (Evian) Zhou — product-minded developer an
     <meta name="view-transition" content="same-origin" />
     <title>{title}</title>
     <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    </script>
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-W93MFMND"></script>
+    <script is:inline>
       const savedTheme = localStorage.getItem('theme');
       const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
