@@ -1,0 +1,29 @@
+---
+import { posts } from '../archive/posts';
+
+export function getStaticPaths() {
+  return posts.map((post) => ({
+    params: { legacy: post.permalink.replace(/^\/+|\/+$/g, '') },
+    props: { target: `/archive/${post.slug}/` },
+  }));
+}
+
+const { target } = Astro.props;
+const canonical = new URL(target, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={canonical} />
+    <title>Moving to the archive</title>
+    <script is:inline define:vars={{ target }}>
+      location.replace(target + location.search + location.hash);
+    </script>
+  </head>
+  <body>
+    <p>This post has moved. <a href={target}>Read it in the archive</a>.</p>
+  </body>
+</html>
