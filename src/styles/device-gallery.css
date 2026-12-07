@@ -23,6 +23,8 @@
 .device-gallery--light .device-gallery__caption { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .device-gallery__slides { transition: none; } }
 .chapter-soft { background: var(--paper-deep); color: var(--ink); }
+.contact-form-embed { display: block; width: 100%; min-height: 900px; border: 0; border-radius: .75rem; background: #fff; }
+:root[data-theme='dark'] .contact-form-embed { filter: invert(1) hue-rotate(180deg); }
 .site-header-wrap { position: sticky; top: 0; z-index: 20; background: var(--paper); }
 .project-chapter { scroll-margin-top: 76px; }
 :root[data-theme='dark'] #omnihealth { background: #3a3029; color: #f3ecdf; }
