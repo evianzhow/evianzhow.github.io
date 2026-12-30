@@ -60,6 +60,12 @@ const { title, description = 'Yifei (Evian) Zhou — product-minded developer an
       </div>
     </footer>
     <script>
+      document.querySelector('.site-header nav')?.addEventListener('focusin', ({ target }) => {
+        if (target instanceof HTMLAnchorElement && target.matches(':focus-visible')) {
+          target.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'instant' });
+        }
+      });
+
       const toggle = document.querySelector('.theme-toggle');
       toggle?.addEventListener('click', () => {
         const current = document.documentElement.dataset.theme;

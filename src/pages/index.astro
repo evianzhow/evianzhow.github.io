@@ -5,7 +5,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Yifei (Evian) Zhou">
   <section class="hero shell">
     <p class="eyebrow">HELLO, I’M EVIAN ZHOW</p>
-    <h1>I make technology feel more considered and useful.</h1>
+    <h1>Make something people want.</h1>
+    <p class="motto-credit">— Y Combinator</p>
     <p class="hero-copy">Welcome. I’m Evian Zhow, a product-minded engineer and McMaster University Master of Engineering graduate. I’ll be working as a DevOps engineer, and I enjoy making complex systems easier for people to use.</p>
     <div class="hero-actions"><a class="button" href="/portfolio">See selected work</a><a class="text-link" href="/contact">Start a conversation</a></div>
   </section>
@@ -23,3 +24,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .hero h1 { position: relative; max-width: 7em; text-wrap: balance; }
+  .hero h1::before, .hero h1::after { user-select: none; }
+  .hero h1::before { content: '“' / ''; position: absolute; inset-inline-end: 100%; }
+  .hero h1::after { content: '”' / ''; }
+  @media (max-width: 1200px) {
+    .hero h1 { margin-inline-start: .16em; }
+  }
+  .motto-credit { margin: 1.25rem 0 0; color: var(--muted); font-size: .9rem; }
+</style>
