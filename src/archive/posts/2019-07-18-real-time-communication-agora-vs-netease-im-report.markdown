@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "A comparison of Agora and NetEase Yunxin for real-time audio and video, covering call flows, SDK support and development effort."
 title: "Real-Time Audio and Video: Agora vs. NetEase Yunxin — Research Report"
 date: '2019-07-18 08:36:04'
 permalink: "/real-time-communication-agora-vs-netease-im-report/"

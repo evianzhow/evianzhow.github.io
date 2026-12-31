@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "A 2017 account of studying the BYD Cloud Service app for iOS and what I learned about the design of connected car software."
 title: Lessons from Reverse Engineering the BYD Cloud Service App
 date: '2017-06-08 04:40:30'
 permalink: "/guan-yu-bi-ya-di-yun-fu-wu-app-ni-xiang-guo-cheng-de-jing-yan/"

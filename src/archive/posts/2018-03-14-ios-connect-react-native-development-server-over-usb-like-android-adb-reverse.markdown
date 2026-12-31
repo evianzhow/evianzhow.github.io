@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I connected a React Native app on a physical iPhone to its development server over USB using usbmux and PeerTalk."
 title: Debugging a React Native iOS App on a Device over USB with usbmux
 date: '2018-03-14 14:52:01'
 permalink: "/ios-connect-react-native-development-server-over-usb-like-android-adb-reverse/"

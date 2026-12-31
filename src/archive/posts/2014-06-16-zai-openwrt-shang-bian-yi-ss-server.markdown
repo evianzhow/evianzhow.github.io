@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Build notes from 2014 on why packaged versions of Shadowsocks for OpenWrt lacked ss-server and what changed in my router build."
 title: Compiling ss-server on OpenWRT
 date: '2014-06-16 04:00:00'
 permalink: "/zai-openwrt-shang-bian-yi-ss-server/"

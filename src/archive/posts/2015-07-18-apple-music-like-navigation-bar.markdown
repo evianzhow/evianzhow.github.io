@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "A look at the navigation bar transition in Apple Music on iOS 8.4 and my experiment recreating the effect in a demo app."
 title: Apple Music like Navigation Bar
 date: '2015-07-18 12:32:25'
 permalink: "/apple-music-like-navigation-bar/"

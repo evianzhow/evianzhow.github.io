@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "What went wrong when I enlarged a virtual disk in ESXi and why I recommend adding a new disk when expanding an Xpenology volume."
 title: How to correctly expand volume size on Xpenology
 date: '2017-09-12 02:39:24'
 permalink: "/expand-volume-size-on-xpenology/"

@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Notes on JPush for React Native, including connection callbacks, alias and tag updates, and differences between iOS and Android."
 title: Problems Encountered Using the JPush React Native SDK
 date: '2018-03-26 07:05:02'
 permalink: "/traps-in-using-jpush-react-native/"

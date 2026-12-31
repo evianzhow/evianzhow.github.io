@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I set up continuous integration for an iOS app using Xcode Server bots, CocoaPods, Dropbox builds and Slack notifications."
 title: Xcode Server Integration
 date: '2015-05-19 14:57:07'
 permalink: "/xcode-server-integration/"
@@ -55,7 +56,7 @@ Suppose a bot runs daily and we want to upload its executable to Dropbox for the
 PRODUCT_NAME="ditto" # Your project name
 EXECUTABLE_NAME="ditto" # Your executable name, if different from the project name
 # Remember to Add Administrator Group to DROPBOX_DIR and Dropbox Folder first!
-DROPBOX_DIR="/Users/Yifei/Dropbox/ditto" # Replace with your Dropbox folder
+DROPBOX_DIR="/Users/username/Dropbox/ditto" # Replace with your Dropbox folder
 # Copy Archive to
 ARCHIVE="${XCS_ARCHIVE}"
 TARGET="/tmp/${PRODUCT_NAME}_${XCS_INTEGRATION_NUMBER}.xcarchive"

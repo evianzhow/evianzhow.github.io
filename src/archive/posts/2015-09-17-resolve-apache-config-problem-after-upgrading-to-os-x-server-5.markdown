@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I restored the Apache virtual hosts for GitLab and Phabricator on my Mac mini after upgrading to OS X Server 5."
 title: Resolving Apache config problem after upgrading to OS X Server 5
 date: '2015-09-17 10:19:29'
 permalink: "/resolve-apache-config-problem-after-upgrading-to-os-x-server-5/"

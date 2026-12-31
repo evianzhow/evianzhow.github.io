@@ -4,10 +4,11 @@ import '../styles/device-gallery.css';
 
 interface Props {
   title: string;
-  description?: string;
+  description: string;
 }
 
-const { title, description = 'Yifei (Evian) Zhou — product-minded developer and designer.' } = Astro.props;
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site);
 ---
 
 <!doctype html>
@@ -16,6 +17,7 @@ const { title, description = 'Yifei (Evian) Zhou — product-minded developer an
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
     <meta name="view-transition" content="same-origin" />
     <title>{title}</title>
     <script is:inline>
@@ -41,9 +43,9 @@ const { title, description = 'Yifei (Evian) Zhou — product-minded developer an
       <a class="wordmark" href="/" aria-label="Evian Zhow — home">Evian Zhow</a>
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
-        <a href="/portfolio">Portfolio</a>
+        <a href="/portfolio/">Portfolio</a>
         <a href="/archive/">Archive</a>
-        <a href="/contact">Contact</a>
+        <a href="/contact/">Contact</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Toggle colour theme">
         <span aria-hidden="true">◐</span>

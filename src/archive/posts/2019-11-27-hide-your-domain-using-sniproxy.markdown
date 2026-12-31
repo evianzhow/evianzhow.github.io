@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Notes from 2019 on home NAS hosting, domain visibility during TLS handshakes and my experience running sniproxy in Docker."
 title: Using sniproxy to Hide the Domain in SSL Handshakes from ISP Inspection
 date: '2019-11-27 06:16:44'
 permalink: "/hide-your-domain-using-sniproxy/"

@@ -6,7 +6,10 @@ export function getStaticPaths() { return [{params:{slug:undefined}}, ...posts.m
 const selected = posts.find(post => post.slug === Astro.params.slug);
 const active = selected || posts[0];
 ---
-<BaseLayout title={selected ? `${selected.title} | Archive` : 'Archive | Yifei (Evian) Zhou'} description="An archive of earlier writing on technology and development.">
+<BaseLayout
+  title={selected ? `${selected.title} | Evian Zhow` : 'Technology & Engineering Archive | Evian Zhow'}
+  description={selected?.description ?? 'Browse Evian Zhow’s technical articles on iOS, React Native, networking and home servers, with notes from projects and experiments dating back to 2014.'}
+>
 <section class:list={['archive', {'archive--reading': selected}]}>
 <header class="archive-heading"><p class="eyebrow">NOTES FROM THE PAST</p><h1>Archive<span> / </span></h1><p>A collection of earlier writing, preserved for the curious.</p></header>
 <div class="archive-split"><aside class="archive-nav" aria-label="Archive posts"><div class="archive-nav-head"><span>THE INDEX</span><span>{posts.length} POSTS</span></div>

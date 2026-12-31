@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I tracked screen visits in a React Native app with Umeng, including navigation events and the first screen shown at launch."
 title: Integrating Umeng Page Analytics into a React Native App
 date: '2018-08-13 15:52:00'
 permalink: "/react-native-app-umeng-integration/"

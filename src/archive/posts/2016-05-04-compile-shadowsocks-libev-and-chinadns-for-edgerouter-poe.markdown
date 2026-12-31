@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Build notes for shadowsocks-libev and ChinaDNS on the Ubiquiti EdgeRouter PoE, covering the MIPS platform and package dependencies."
 title: Compile shadowsocks-libev and ChinaDNS for EdgeRouter PoE
 date: '2016-05-04 15:09:29'
 permalink: "/compile-shadowsocks-libev-and-chinadns-for-edgerouter-poe/"

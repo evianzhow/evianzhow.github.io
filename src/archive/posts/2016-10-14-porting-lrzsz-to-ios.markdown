@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "My experience porting the lrzsz file transfer tools to iOS, comparing cross-compilation on a Mac with building directly on the device."
 title: Porting lrzsz to iOS
 date: '2016-10-14 07:15:57'
 permalink: "/porting-lrzsz-to-ios/"

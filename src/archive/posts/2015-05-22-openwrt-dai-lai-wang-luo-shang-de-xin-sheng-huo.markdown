@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I rebuilt my dorm network around an OpenWrt router, from campus authentication to keeping network services running."
 title: A New Network Life with OpenWRT
 date: '2015-05-22 18:04:46'
 permalink: "/openwrt-dai-lai-wang-luo-shang-de-xin-sheng-huo/"

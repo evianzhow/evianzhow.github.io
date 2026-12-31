@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Notes from my OpenWrt setup on how Privoxy interacted with a transparent Shadowsocks proxy and why the service account mattered."
 title: Making a ShadowSocks Transparent Proxy Work with Privoxy
 date: '2014-07-16 04:00:00'
 permalink: "/rang-shadowsocks-touming-daili/"

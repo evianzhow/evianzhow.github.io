@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I upgraded an HP N54L MicroServer to run ESXi and Synology DSM, including hardware choices, compatibility and costs."
 title: Tinkering with an N54L
 date: '2016-06-10 16:49:45'
 permalink: "/yi-tai-n54l-de-zhe-teng-zhi-lu/"

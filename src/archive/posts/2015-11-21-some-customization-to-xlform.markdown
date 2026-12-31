@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Two ways I customized XLForm for an iOS project, with a closer look at how cell configuration works during initialization."
 title: Some customizations to XLForm
 date: '2015-11-21 04:25:12'
 permalink: "/some-customization-to-xlform/"

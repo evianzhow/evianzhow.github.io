@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I traced an intermittent shutdown issue on an 11th-generation Intel NUC to the Xe graphics driver and managed updates in Windows."
 title: Fixing an Issue with 11th-Generation NUCs Occasionally Not Powering Off Completely
 date: '2022-05-05 14:40:00'
 permalink: "/fixing-11th-nuc-issues/"

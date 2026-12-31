@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "A reference matching TA-Lib’s CDL functions to candlestick patterns, with the conditions each function checks in the TA-Lib 0.4 source code."
 title: Candlestick Pattern Recognition in TA-Lib Explained
 date: '2017-08-21 12:48:34'
 permalink: "/explanation-of-candlesticks-pattern-recognization-in-ta-lib/"
